@@ -444,6 +444,8 @@ df_all = load_data(DATA_PATH)
 # ---------------------------------------------------------------------------
 
 st.sidebar.title("Filters & Options")
+st.sidebar.caption("👤 **Author:** Abhiram\n\n📚 **Course:** Data Visualization & Storytelling")
+st.sidebar.divider()
 
 year_min = int(df_all["Registration_Year"].min())
 year_max = int(df_all["Registration_Year"].max())
@@ -531,6 +533,7 @@ st.sidebar.metric("Records in selection", fmt_int(len(df)), f"of {fmt_int(len(df
 
 st.title("VAHAN RTO Registration Analytics")
 st.caption(
+    f"**Prepared by:** Abhiram | **Course:** Data Visualization & Storytelling (DVS) | "
     f"{fmt_int(len(df_all))} registrations · {df_all['State'].nunique()} states · "
     f"{year_min} to {year_max}")
 
